@@ -1,0 +1,31 @@
+/* Regla para aplicarlo a todos los h1 de la página 
+tipoComponente{
+atributos que vas a aplicar
+}
+*/
+h1{
+    color: lightsalmon
+}
+
+h2{
+    color: crimson;
+
+}
+
+/*colores a los label y al button*/
+
+label{
+
+    color:olivedrab ;
+}
+
+button{
+
+    background: DarkGoldenrod;
+}
+
+/* color a toda la pagina*/
+
+body{
+    background-color:Cornsilk ;
+}

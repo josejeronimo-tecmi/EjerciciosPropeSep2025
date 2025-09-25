@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Ejemplo de cadenas</title>
+        <!--La tag link sirve para mandar a llamar una hoja de estilos en css-->
+        <link rel="stylesheet" href="style.css"> 
+    </head>
+    <body>
+        <h1>Ejemplo para el manejo de cadenas</h1>
+        <h2>Captura de nuevo cliente</h2>
+        <label>Ingrese el nombre completo</label>
+        <input type="text" id="cajaNombre"></input>
+        <br><br>
+        <label>Ingrese el apellido paterno completo</label>
+        <input type="text" id="cajaApellidoPaterno"></input>
+        <br><br>
+        <label>Ingrese el apellido materno completo</label>
+        <input type="text" id="cajaApellidoMaterno"></input>
+        <br><br>
+        <button type="button" onclick="concatenarCadena();" >Generar nombre completo</button>
+        <!--La tag script sirve para referenciar un archivo .js-->
+        <script src="cadena.js"></script>
+        <br><br>
+        <label> El nombre completo es: </label>
+        <input type="text" id="cajaNombreCompleto" disabled></input>
+        <br><br>
+        <label> La posición 7 es: </label>
+        <input type="text" id="cajaPosicion" disabled></input>
+        
+    </body>
+</html>
