@@ -7,3 +7,4 @@ function convertidorMetrosKilometros(){
    //Asignar el valor de la variable kilometros en la cajaKilometros de la página. 
    document.getElementById("cajaKilometros").value=kilometros;
 }
+  
